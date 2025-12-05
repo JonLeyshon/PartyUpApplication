@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --background: #dad9d9;
+  --foreground: #12243e;
+  --primary-orange: #f0854d;
+  --secondary-orange: #f48850;
+  --active-orange: #fd6524;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary-orange);
+  --color-secondary: var(--secondary-orange);
+  --color-active: var(--active-orange);
+  --font-sans: var(--font-kanit);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #12243e;
+    --foreground: #dad9d9;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-kanit), sans-serif;
+}
+
+.smallButton {
+  @apply font-bold text-2xl text-center w-[275px] md:w-[400px] lg:w-[580px] py-4 bg-primary text-background rounded-2xl hover:bg-active;
+}
